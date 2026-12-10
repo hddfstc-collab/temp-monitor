@@ -48,8 +48,8 @@ async function collect() {
     }).format(now)
   );
 
-  // 한국시간 06:00 이상 12:00 미만에만 수집
-  if (kstHour < 6 || kstHour >= 12) {
+  // 한국시간 06:00~23:59에만 수집
+  if (kstHour < 6) {
     console.log(
       `[Skip] 현재 한국시간 ${kstHour}시, 수집시간 외입니다.`
     );
