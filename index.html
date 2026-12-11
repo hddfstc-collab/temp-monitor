@@ -743,11 +743,16 @@
                             grid: { display: true, color: '#f0f0f0' }
                         },
                         y: {
-                            type: 'linear',
-                            position: 'left',
-                            beginAtZero: false,
-                            title: { display: true, text: '온도 (°C)' },
-                            ticks: { color: '#e74c3c' }
+                          type: 'linear',
+                          position: 'left',
+                          beginAtZero: false,
+                          min: 20,
+                          max: 28,
+                          title: { display: true, text: '온도 (°C)' },
+                          ticks: {
+                            color: '#e74c3c',
+                            stepSize: 0.5
+                          }
                         },
                         y1: {
                             type: 'linear',
